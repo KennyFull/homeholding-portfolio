@@ -25,6 +25,19 @@ HomeHolding is a multi-user property management system for short-term rentals. I
 
 The browser interface uses HTML, CSS, and JavaScript. PHP handles server-side business logic and accesses SQLite through PDO SQLite. Each operator uses an account workspace, and role-based permissions control access. The platform-owner panel provides a separate interface for account administration and invitations. The project uses no server-side framework or build tools.
 
+[Workflow overview](docs/workflows.md)
+
+## Screenshots
+
+![Booking grid and main workspace](screenshots/booking-grid.png)
+
+- [Front-desk dashboard](screenshots/front-desk.png)
+- [Occupancy](screenshots/occupancy.png)
+- [Booking folio](screenshots/booking-folio.png)
+- [Guest directory](screenshots/guests.png)
+- [Payment operations report](screenshots/financial-report.png)
+- [Occupancy and revenue report](screenshots/reports.png)
+
 ## Demo
 
 Visit [HomeHolding](https://homeholding.online). Demo access is available on request.
