@@ -12,3 +12,4 @@ Captured in the HomeHolding demo workspace with sample data.
 | [Guest directory](guests.png) | База гостей |
 | [Payment operations report](financial-report.png) | Отчёт по оплатам |
 | [Occupancy and revenue metrics](reports.png) | Отчёт по загрузке и выручке |
+| [Room, rate, channel, and service settings](room-settings.png) | Настройки номеров, тарифов, каналов и услуг |
