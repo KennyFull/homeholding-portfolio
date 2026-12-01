@@ -37,6 +37,7 @@ HomeHolding — многопользовательская система упр
 - [База гостей](screenshots/guests.png)
 - [Отчёт по оплатам](screenshots/financial-report.png)
 - [Отчёт по загрузке и выручке](screenshots/reports.png)
+- [Настройки номеров, тарифов, каналов и услуг](screenshots/room-settings.png)
 
 ## Демонстрация
 

@@ -37,6 +37,7 @@ The browser interface uses HTML, CSS, and JavaScript. PHP handles server-side bu
 - [Guest directory](screenshots/guests.png)
 - [Payment operations report](screenshots/financial-report.png)
 - [Occupancy and revenue report](screenshots/reports.png)
+- [Room, rate, channel, and service settings](screenshots/room-settings.png)
 
 ## Demo
 
